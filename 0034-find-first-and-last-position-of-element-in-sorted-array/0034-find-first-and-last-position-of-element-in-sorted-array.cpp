@@ -1,14 +1,40 @@
 class Solution {
 public:
     vector<int> searchRange(vector<int>& nums, int target) {
-        auto low  = lower_bound(nums.begin(),nums.end(),target);
+        int n = nums.size();
+        int l=0;
+        int r =n-1,first=-1,last=-1;
+        while(l<=r){
+            int mid = l+(r-l)/2;
+            if(nums[mid]==target){
+                first = mid;
+                r=mid-1;
+            }
+            else if(nums[mid]<target){
+                l = mid+1;
+            }
+            else{
+                r=mid-1;
+            }
+        }
+        if(first==-1)return {-1,-1};
+        l=first;
+        r=n-1;
+        while(l<=r){
+            int mid = l+(r-l)/2;
+            if(nums[mid]==target){
+                last = mid;
+                l=mid+1;
+            }
+            else if(nums[mid]<target){
+                l=mid+1;
+            }
+            else{
+                r=mid-1;
+            }
 
-        if(low==nums.end() || *low!=target)return {-1,-1};
+        }
+        return {first,last};
 
-        auto high = upper_bound(nums.begin(),nums.end(),target);
-
-        int l = low-nums.begin();
-        int r= (high-nums.begin())-1;
-        return {l,r};
     }
 };
