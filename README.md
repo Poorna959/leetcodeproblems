@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2844-sum-of-squares-of-special-elements](https://github.com/Poorna959/leetcodeproblems/tree/master/2844-sum-of-squares-of-special-elements) |
 | [2856-count-complete-subarrays-in-an-array](https://github.com/Poorna959/leetcodeproblems/tree/master/2856-count-complete-subarrays-in-an-array) |
 | [2868-continuous-subarrays](https://github.com/Poorna959/leetcodeproblems/tree/master/2868-continuous-subarrays) |
+| [2917-count-pairs-whose-sum-is-less-than-target](https://github.com/Poorna959/leetcodeproblems/tree/master/2917-count-pairs-whose-sum-is-less-than-target) |
 | [2965-find-missing-and-repeated-values](https://github.com/Poorna959/leetcodeproblems/tree/master/2965-find-missing-and-repeated-values) |
 | [3213-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/Poorna959/leetcodeproblems/tree/master/3213-count-subarrays-where-max-element-appears-at-least-k-times) |
 | [3225-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Poorna959/leetcodeproblems/tree/master/3225-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2000-reverse-prefix-of-word](https://github.com/Poorna959/leetcodeproblems/tree/master/2000-reverse-prefix-of-word) |
 | [2236-maximum-twin-sum-of-a-linked-list](https://github.com/Poorna959/leetcodeproblems/tree/master/2236-maximum-twin-sum-of-a-linked-list) |
 | [2396-strictly-palindromic-number](https://github.com/Poorna959/leetcodeproblems/tree/master/2396-strictly-palindromic-number) |
+| [2917-count-pairs-whose-sum-is-less-than-target](https://github.com/Poorna959/leetcodeproblems/tree/master/2917-count-pairs-whose-sum-is-less-than-target) |
 | [3356-zero-array-transformation-ii](https://github.com/Poorna959/leetcodeproblems/tree/master/3356-zero-array-transformation-ii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Poorna959/leetcodeproblems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Sorting
@@ -181,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1675-magnetic-force-between-two-balls](https://github.com/Poorna959/leetcodeproblems/tree/master/1675-magnetic-force-between-two-balls) |
 | [2263-maximum-running-time-of-n-computers](https://github.com/Poorna959/leetcodeproblems/tree/master/2263-maximum-running-time-of-n-computers) |
 | [2600-maximum-tastiness-of-candy-basket](https://github.com/Poorna959/leetcodeproblems/tree/master/2600-maximum-tastiness-of-candy-basket) |
+| [2917-count-pairs-whose-sum-is-less-than-target](https://github.com/Poorna959/leetcodeproblems/tree/master/2917-count-pairs-whose-sum-is-less-than-target) |
 | [3536-maximum-product-of-two-digits](https://github.com/Poorna959/leetcodeproblems/tree/master/3536-maximum-product-of-two-digits) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Poorna959/leetcodeproblems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Math
@@ -446,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2134-maximize-the-confusion-of-an-exam](https://github.com/Poorna959/leetcodeproblems/tree/master/2134-maximize-the-confusion-of-an-exam) |
 | [2263-maximum-running-time-of-n-computers](https://github.com/Poorna959/leetcodeproblems/tree/master/2263-maximum-running-time-of-n-computers) |
 | [2600-maximum-tastiness-of-candy-basket](https://github.com/Poorna959/leetcodeproblems/tree/master/2600-maximum-tastiness-of-candy-basket) |
+| [2917-count-pairs-whose-sum-is-less-than-target](https://github.com/Poorna959/leetcodeproblems/tree/master/2917-count-pairs-whose-sum-is-less-than-target) |
 | [3356-zero-array-transformation-ii](https://github.com/Poorna959/leetcodeproblems/tree/master/3356-zero-array-transformation-ii) |
 ## Prefix Sum
 |  |
