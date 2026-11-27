@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/Poorna959/leetcodeproblems/tree/master/1732-find-the-highest-altitude) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/Poorna959/leetcodeproblems/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1813-maximum-erasure-value](https://github.com/Poorna959/leetcodeproblems/tree/master/1813-maximum-erasure-value) |
+| [2210-find-target-indices-after-sorting-array](https://github.com/Poorna959/leetcodeproblems/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2263-maximum-running-time-of-n-computers](https://github.com/Poorna959/leetcodeproblems/tree/master/2263-maximum-running-time-of-n-computers) |
 | [2453-destroy-sequential-targets](https://github.com/Poorna959/leetcodeproblems/tree/master/2453-destroy-sequential-targets) |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Poorna959/leetcodeproblems/tree/master/2552-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Poorna959/leetcodeproblems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Poorna959/leetcodeproblems/tree/master/1482-how-many-numbers-are-smaller-than-the-current-number) |
 | [1675-magnetic-force-between-two-balls](https://github.com/Poorna959/leetcodeproblems/tree/master/1675-magnetic-force-between-two-balls) |
+| [2210-find-target-indices-after-sorting-array](https://github.com/Poorna959/leetcodeproblems/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2263-maximum-running-time-of-n-computers](https://github.com/Poorna959/leetcodeproblems/tree/master/2263-maximum-running-time-of-n-computers) |
 | [2600-maximum-tastiness-of-candy-basket](https://github.com/Poorna959/leetcodeproblems/tree/master/2600-maximum-tastiness-of-candy-basket) |
 | [2917-count-pairs-whose-sum-is-less-than-target](https://github.com/Poorna959/leetcodeproblems/tree/master/2917-count-pairs-whose-sum-is-less-than-target) |
@@ -447,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1675-magnetic-force-between-two-balls](https://github.com/Poorna959/leetcodeproblems/tree/master/1675-magnetic-force-between-two-balls) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/Poorna959/leetcodeproblems/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [2134-maximize-the-confusion-of-an-exam](https://github.com/Poorna959/leetcodeproblems/tree/master/2134-maximize-the-confusion-of-an-exam) |
+| [2210-find-target-indices-after-sorting-array](https://github.com/Poorna959/leetcodeproblems/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2263-maximum-running-time-of-n-computers](https://github.com/Poorna959/leetcodeproblems/tree/master/2263-maximum-running-time-of-n-computers) |
 | [2600-maximum-tastiness-of-candy-basket](https://github.com/Poorna959/leetcodeproblems/tree/master/2600-maximum-tastiness-of-candy-basket) |
 | [2917-count-pairs-whose-sum-is-less-than-target](https://github.com/Poorna959/leetcodeproblems/tree/master/2917-count-pairs-whose-sum-is-less-than-target) |
