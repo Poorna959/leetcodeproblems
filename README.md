@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2453-destroy-sequential-targets](https://github.com/Poorna959/leetcodeproblems/tree/master/2453-destroy-sequential-targets) |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Poorna959/leetcodeproblems/tree/master/2552-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2600-maximum-tastiness-of-candy-basket](https://github.com/Poorna959/leetcodeproblems/tree/master/2600-maximum-tastiness-of-candy-basket) |
+| [2614-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Poorna959/leetcodeproblems/tree/master/2614-maximum-count-of-positive-integer-and-negative-integer) |
 | [2844-sum-of-squares-of-special-elements](https://github.com/Poorna959/leetcodeproblems/tree/master/2844-sum-of-squares-of-special-elements) |
 | [2856-count-complete-subarrays-in-an-array](https://github.com/Poorna959/leetcodeproblems/tree/master/2856-count-complete-subarrays-in-an-array) |
 | [2868-continuous-subarrays](https://github.com/Poorna959/leetcodeproblems/tree/master/2868-continuous-subarrays) |
@@ -460,6 +461,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2210-find-target-indices-after-sorting-array](https://github.com/Poorna959/leetcodeproblems/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2263-maximum-running-time-of-n-computers](https://github.com/Poorna959/leetcodeproblems/tree/master/2263-maximum-running-time-of-n-computers) |
 | [2600-maximum-tastiness-of-candy-basket](https://github.com/Poorna959/leetcodeproblems/tree/master/2600-maximum-tastiness-of-candy-basket) |
+| [2614-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Poorna959/leetcodeproblems/tree/master/2614-maximum-count-of-positive-integer-and-negative-integer) |
 | [2917-count-pairs-whose-sum-is-less-than-target](https://github.com/Poorna959/leetcodeproblems/tree/master/2917-count-pairs-whose-sum-is-less-than-target) |
 | [3356-zero-array-transformation-ii](https://github.com/Poorna959/leetcodeproblems/tree/master/3356-zero-array-transformation-ii) |
 ## Prefix Sum
@@ -499,6 +501,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1034-subarrays-with-k-different-integers](https://github.com/Poorna959/leetcodeproblems/tree/master/1034-subarrays-with-k-different-integers) |
 | [1987-substrings-of-size-three-with-distinct-characters](https://github.com/Poorna959/leetcodeproblems/tree/master/1987-substrings-of-size-three-with-distinct-characters) |
 | [2453-destroy-sequential-targets](https://github.com/Poorna959/leetcodeproblems/tree/master/2453-destroy-sequential-targets) |
+| [2614-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Poorna959/leetcodeproblems/tree/master/2614-maximum-count-of-positive-integer-and-negative-integer) |
 ## Bit Manipulation
 |  |
 | ------- |
