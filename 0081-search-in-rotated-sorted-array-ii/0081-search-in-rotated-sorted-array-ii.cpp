@@ -2,25 +2,33 @@ class Solution {
 public:
     bool search(vector<int>& nums, int target) {
         int n = nums.size();
-        int  l =0;
+        int l=0;
         int r=n-1;
         while(l<=r){
-            int mid  = l+(r-l)/2;
-            if(nums[mid]==target)return true;
-            else if(nums[l]== nums[r] && nums[r] == nums[mid]){l++;r--;}
-            else if(nums[l]<=nums[mid])
-             if(nums[l]<=target && target<nums[mid]){
-                r= mid-1;
+            int mid = l+(r-l)/2;
+            if(nums[mid]==target){
+                return true;
             }
-            else{
-                l= mid+1;
+            if(nums[l]==nums[mid] && nums[l]==nums[r]){
+                l++;
+                r--;
+                continue;
+            }
+            
+            else if(nums[l]<=nums[mid]){
+                if(nums[l]<=target && target<nums[mid]){
+                    r=mid-1;
+                }
+                else{
+                    l=mid+1;
+                }
             }
             else{
                 if(nums[mid]<target && target<=nums[r]){
-                    l = mid+1;
+                    l=mid+1;
                 }
                 else{
-                    r= mid-1;
+                    r=mid-1;
                 }
             }
         }
