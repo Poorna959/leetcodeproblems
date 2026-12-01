@@ -706,6 +706,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/Poorna959/leetcodeproblems/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0100-same-tree) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Poorna959/leetcodeproblems/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0572-subtree-of-another-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0572-subtree-of-another-tree) |
 | [0975-range-sum-of-bst](https://github.com/Poorna959/leetcodeproblems/tree/master/0975-range-sum-of-bst) |
 ## Doubly-Linked List
 |  |
@@ -748,12 +749,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Poorna959/leetcodeproblems/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0100-same-tree) |
+| [0572-subtree-of-another-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0572-subtree-of-another-tree) |
 | [0975-range-sum-of-bst](https://github.com/Poorna959/leetcodeproblems/tree/master/0975-range-sum-of-bst) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Poorna959/leetcodeproblems/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0100-same-tree) |
+| [0572-subtree-of-another-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0572-subtree-of-another-tree) |
 | [0975-range-sum-of-bst](https://github.com/Poorna959/leetcodeproblems/tree/master/0975-range-sum-of-bst) |
 ## Binary Search Tree
 |  |
@@ -763,4 +766,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0100-same-tree) |
+## String Matching
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0572-subtree-of-another-tree) |
+## Hash Function
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0572-subtree-of-another-tree) |
 <!---LeetCode Topics End-->
