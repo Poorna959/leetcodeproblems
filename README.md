@@ -247,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/Poorna959/leetcodeproblems/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/Poorna959/leetcodeproblems/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/Poorna959/leetcodeproblems/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/Poorna959/leetcodeproblems/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/Poorna959/leetcodeproblems/tree/master/0290-word-pattern) |
 | [0316-remove-duplicate-letters](https://github.com/Poorna959/leetcodeproblems/tree/master/0316-remove-duplicate-letters) |
 | [0344-reverse-string](https://github.com/Poorna959/leetcodeproblems/tree/master/0344-reverse-string) |
@@ -624,6 +625,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Poorna959/leetcodeproblems/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/Poorna959/leetcodeproblems/tree/master/0039-combination-sum) |
 | [0047-permutations-ii](https://github.com/Poorna959/leetcodeproblems/tree/master/0047-permutations-ii) |
+| [0257-binary-tree-paths](https://github.com/Poorna959/leetcodeproblems/tree/master/0257-binary-tree-paths) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/Poorna959/leetcodeproblems/tree/master/2375-construct-smallest-number-from-di-string) |
 ## Matrix
 |  |
@@ -719,6 +721,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/Poorna959/leetcodeproblems/tree/master/0257-binary-tree-paths) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Poorna959/leetcodeproblems/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0513-find-bottom-left-tree-value](https://github.com/Poorna959/leetcodeproblems/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0543-diameter-of-binary-tree) |
@@ -774,6 +777,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0222-count-complete-tree-nodes](https://github.com/Poorna959/leetcodeproblems/tree/master/0222-count-complete-tree-nodes) |
+| [0257-binary-tree-paths](https://github.com/Poorna959/leetcodeproblems/tree/master/0257-binary-tree-paths) |
 | [0513-find-bottom-left-tree-value](https://github.com/Poorna959/leetcodeproblems/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0572-subtree-of-another-tree) |
@@ -793,6 +797,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0222-count-complete-tree-nodes](https://github.com/Poorna959/leetcodeproblems/tree/master/0222-count-complete-tree-nodes) |
+| [0257-binary-tree-paths](https://github.com/Poorna959/leetcodeproblems/tree/master/0257-binary-tree-paths) |
 | [0513-find-bottom-left-tree-value](https://github.com/Poorna959/leetcodeproblems/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Poorna959/leetcodeproblems/tree/master/0572-subtree-of-another-tree) |
