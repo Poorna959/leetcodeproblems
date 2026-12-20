@@ -1,5 +1,4 @@
-/**q.push(curr->left);
-q.push(curr->right);
+/**
  * Definition for a binary tree node.
  * struct TreeNode {
  *     int val;
@@ -13,18 +12,21 @@ q.push(curr->right);
 class Solution {
 public:
     bool isCompleteTree(TreeNode* root) {
-        queue<TreeNode *> q;
+        queue<TreeNode *>q;
         q.push(root);
-        bool nullfound = false;
+        bool nullfound =false;
         while(!q.empty()){
-            TreeNode * curr = q.front();
+            auto node = q.front();
             q.pop();
-            if(curr==NULL){nullfound=true;continue;}
+            if(node==NULL){nullfound=true;
+                continue;
+            }
             if(nullfound)return false;
 
-            q.push(curr->left);
-            q.push(curr->right);
-
+           
+                q.push(node->left);
+                q.push(node->right);
+            
         }
         return true;
     }
