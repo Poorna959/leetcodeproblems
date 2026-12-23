@@ -11,23 +11,17 @@
  */
 class Solution {
 private:
-    int ans = 0;
-    int height(TreeNode *root){
+    int ans =0;
+    int cal(TreeNode *root){
         if(root==NULL)return 0;
-
-        int left = height(root->left);
-        int right = height(root->right);
+        int left = cal(root->left);
+        int right = cal(root->right);
         ans = max(ans,left+right);
-        return max(left,right)+1;
+        return 1+max(left,right);
     }
 public:
     int diameterOfBinaryTree(TreeNode* root) {
-        //description
-        // GIVEN : ROOT
-        // RETURN : LENGTH OF THE DIAMETER OF THE ROOT
-        // WHAT IS DIAMETER OF BT :IT IS THE LENGTH F THE LONGEST PATH BTW ANY TWO NODES IN A TREEE AND MAINY THIS PATH MAY OR MAY NOT PASS THROUGH THE ROOT
-        
-        height(root);
-        return ans;  
+        cal(root);
+        return ans;
     }
 };
