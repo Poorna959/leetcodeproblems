@@ -215,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/Poorna959/leetcodeproblems/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/Poorna959/leetcodeproblems/tree/master/0227-basic-calculator-ii) |
 | [0231-power-of-two](https://github.com/Poorna959/leetcodeproblems/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Poorna959/leetcodeproblems/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/Poorna959/leetcodeproblems/tree/master/0412-fizz-buzz) |
 | [0445-add-two-numbers-ii](https://github.com/Poorna959/leetcodeproblems/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/Poorna959/leetcodeproblems/tree/master/0509-fibonacci-number) |
@@ -755,6 +756,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Poorna959/leetcodeproblems/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/Poorna959/leetcodeproblems/tree/master/2396-strictly-palindromic-number) |
 ## Bucket Sort
 |  |
