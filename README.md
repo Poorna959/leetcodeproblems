@@ -539,6 +539,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Poorna959/leetcodeproblems/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/Poorna959/leetcodeproblems/tree/master/0024-swap-nodes-in-pairs) |
+| [0203-remove-linked-list-elements](https://github.com/Poorna959/leetcodeproblems/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Poorna959/leetcodeproblems/tree/master/0206-reverse-linked-list) |
 | [0224-basic-calculator](https://github.com/Poorna959/leetcodeproblems/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/Poorna959/leetcodeproblems/tree/master/0231-power-of-two) |
@@ -666,6 +667,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Poorna959/leetcodeproblems/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Poorna959/leetcodeproblems/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/Poorna959/leetcodeproblems/tree/master/0148-sort-list) |
+| [0203-remove-linked-list-elements](https://github.com/Poorna959/leetcodeproblems/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Poorna959/leetcodeproblems/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Poorna959/leetcodeproblems/tree/master/0234-palindrome-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Poorna959/leetcodeproblems/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
