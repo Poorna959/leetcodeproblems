@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3428-find-the-xor-of-numbers-which-appear-twice](https://github.com/Poorna959/leetcodeproblems/tree/master/3428-find-the-xor-of-numbers-which-appear-twice) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Poorna959/leetcodeproblems/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Poorna959/leetcodeproblems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [4212-toggle-light-bulbs](https://github.com/Poorna959/leetcodeproblems/tree/master/4212-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2917-count-pairs-whose-sum-is-less-than-target](https://github.com/Poorna959/leetcodeproblems/tree/master/2917-count-pairs-whose-sum-is-less-than-target) |
 | [3536-maximum-product-of-two-digits](https://github.com/Poorna959/leetcodeproblems/tree/master/3536-maximum-product-of-two-digits) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Poorna959/leetcodeproblems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [4212-toggle-light-bulbs](https://github.com/Poorna959/leetcodeproblems/tree/master/4212-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -364,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2810-faulty-keyboard](https://github.com/Poorna959/leetcodeproblems/tree/master/2810-faulty-keyboard) |
 | [3174-clear-digits](https://github.com/Poorna959/leetcodeproblems/tree/master/3174-clear-digits) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Poorna959/leetcodeproblems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [4212-toggle-light-bulbs](https://github.com/Poorna959/leetcodeproblems/tree/master/4212-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -413,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2965-find-missing-and-repeated-values](https://github.com/Poorna959/leetcodeproblems/tree/master/2965-find-missing-and-repeated-values) |
 | [3225-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Poorna959/leetcodeproblems/tree/master/3225-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3428-find-the-xor-of-numbers-which-appear-twice](https://github.com/Poorna959/leetcodeproblems/tree/master/3428-find-the-xor-of-numbers-which-appear-twice) |
+| [4212-toggle-light-bulbs](https://github.com/Poorna959/leetcodeproblems/tree/master/4212-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
